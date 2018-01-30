@@ -1,1 +1,1 @@
-Welcome to the WinThumbsPreloader wiki!
+Welcome to the `WinThumbsPreloader` wiki!
